@@ -1,6 +1,6 @@
 ## Download CanvaCord
 
-To get started, find the latest release from the Releases page and download the option for your system. Extract the contents to find the executable to run CanvaCord. You can move this executable wherever on your system you want CanvaCord to live -- it'll place all of the files it needs in the folder where it's run from. (If you want/need to move it in the future, just move the whole directory it's in.)
+To get started, find the latest release from the Releases page and download the option for your system. Extract the contents to find the executable to run CanvaCord. You can move this executable wherever on your system you want CanvaCord to live -- it'll place all of the files it needs in the folder where it's run from. If you want/need to move it in the future, just move the whole directory it's in.
 
 ## Prepare Your Accounts
 
