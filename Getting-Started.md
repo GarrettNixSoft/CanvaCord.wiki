@@ -40,6 +40,6 @@ Lastly, create a Discord Server, or choose an existing one you have Admin privil
 
 ### Run CanvaCord
 
-Once all of these are set up, you can run CanvaCord and provide it with your information. To run the CanvaCord jar, run the following command from your command line: `java -jar [name]` (where [name] is the exact file name of the JAR file).
+Once all of these are set up, you can run CanvaCord and provide it with your information. To start CanvaCord, run the following command from your command line in the directory where your CanvaCord JAR file is located: `java -jar [name]` (where [name] is the exact file name of the JAR file).
 
 CanvaCord will first verify that it can access both your Canvas information and your Discord server, then if there are no problems, it will launch.
