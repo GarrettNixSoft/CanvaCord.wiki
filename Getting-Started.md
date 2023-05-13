@@ -27,7 +27,3 @@ To create a Discord Bot, go to the [Discord Developer Portal](https://discord.co
 Lastly, create a Discord Server, or choose an existing one you have Admin privileges in, to invite your new Discord Bot to. You can use the [Discord Permissions Calculator](https://discordapi.com/permissions.html) to generate an invite link for your Bot -- you only need to check the Administrator box and paste your bot's Client ID (found on the bot's application page in the Developer Portal) to generate the link.
 
 Once all of these are set up, you can run CanvaCord and provide it with your information. CanvaCord will first verify that it can access both your Canvas information and your Discord server, then if there are no problems, it will launch.
-
-## Create Instances
-
-TODO
