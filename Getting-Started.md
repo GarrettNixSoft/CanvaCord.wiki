@@ -1,3 +1,7 @@
+## Install Java
+
+If you don't have an up-to-date version of Java installed, you'll need to get one before using CanvaCord (CanvaCord requires at least Java 19 as of writing this). You can get Java 20 [here](https://adoptium.net/temurin/releases/?version=20).
+
 ## Download CanvaCord
 
 To get started, find the latest release from the Releases page and download the option for your system. Extract the contents to find the executable to run CanvaCord. You can move this executable wherever on your system you want CanvaCord to live -- it'll place all of the files it needs in the folder where it's run from. If you want/need to move it in the future, just move the whole directory it's in.
