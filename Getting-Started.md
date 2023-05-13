@@ -2,6 +2,8 @@
 
 If you don't have an up-to-date version of Java installed, you'll need to get one before using CanvaCord (CanvaCord requires at least Java 19 as of writing this). You can get Java 20 [here](https://adoptium.net/temurin/releases/?version=20).
 
+To verify that Java is properly installed so that CanvaCord can run, run the command `java -version` from your command line. If the version printed is 19 or greater, CanvaCord will run.
+
 ## Download CanvaCord
 
 To get started, find the latest release from the Releases page and download the option for your system. Extract the contents to find the executable to run CanvaCord. You can move this executable wherever on your system you want CanvaCord to live -- it'll place all of the files it needs in the folder where it's run from. If you want/need to move it in the future, just move the whole directory it's in.
@@ -38,4 +40,6 @@ Lastly, create a Discord Server, or choose an existing one you have Admin privil
 
 ### Run CanvaCord
 
-Once all of these are set up, you can run CanvaCord and provide it with your information. CanvaCord will first verify that it can access both your Canvas information and your Discord server, then if there are no problems, it will launch.
+Once all of these are set up, you can run CanvaCord and provide it with your information. To run the CanvaCord jar, run the following command from your command line: `java -jar [name]` (where [name] is the exact file name of the JAR file).
+
+CanvaCord will first verify that it can access both your Canvas information and your Discord server, then if there are no problems, it will launch.
